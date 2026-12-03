@@ -6,7 +6,7 @@ A curated list of remote coding agent tools - control Claude Code, Codex, Cursor
 
 ## Why This List
 
-Coding agents now run for hours on your computer, but they still stop and wait for you. Remote coding agent tools put that session on your phone: start work at your desk, then steer it, answer prompts and approve commands from anywhere. This list keeps it simple: 20 tools that let you control, monitor or approve Claude Code, Codex, Cursor, OpenCode and other coding agents from a phone, a mobile app, the web or another device. It covers remote control apps, agent workspaces with mobile companions, phone approvals and phone terminals for agents. Coding agents on their own do not fit this list. Each entry is one line: name, what it does, and link.
+Coding agents now run for hours on your computer, but they still stop and wait for you. Remote coding agent tools put that session on your phone: start work at your desk, then steer it, answer prompts and approve commands from anywhere. This list keeps it simple: 24 tools that let you control, monitor or approve Claude Code, Codex, Cursor, OpenCode and other coding agents from a phone, a mobile app, the web or another device. It covers remote control apps, agent workspaces with mobile companions, phone approvals and phone terminals for agents. Coding agents on their own do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
