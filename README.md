@@ -1,6 +1,6 @@
 # 📱 Awesome Remote Coding Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-25-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-26-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
 
 A curated list of remote coding agent tools - control Claude Code, Codex, Cursor and other AI coding agents from your phone, with mobile apps, remote control and phone approvals.
 
@@ -43,6 +43,7 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 | [Cerium](https://github.com/CeriumHQ/cerium) | Open-source agentic development environment running Claude Code, Codex, Cursor and other local harnesses in one thread, with phone steering and tool-call approvals. |
 | [Hub](https://usehub.dev/) | Self-hosted dispatcher that runs many Claude Code and Codex sessions and brings only the decisions to you in the browser or Telegram on your phone. |
 | [LeapMux](https://leapmux.dev/) | Pre-release workspace to run coding agents in git worktrees from desktop, browser or phone |
+| [Temmo](https://github.com/bcmyguest/temmo) | Self-hosted workspace that runs Claude Code, Codex, Cursor and OpenCode in OpenShell sandboxes, with a phone web app to steer sessions and answer their questions. |
 
 ## Phone Approvals and First-Party Remote
 
