@@ -1,12 +1,12 @@
 # 📱 Awesome Remote Coding Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-26-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-27-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
 
 A curated list of remote coding agent tools - control Claude Code, Codex, Cursor and other AI coding agents from your phone, with mobile apps, remote control and phone approvals.
 
 ## Why This List
 
-Coding agents now run for hours on your computer, but they still stop and wait for you. Remote coding agent tools put that session on your phone: start work at your desk, then steer it, answer prompts and approve commands from anywhere. This list keeps it simple: 26 tools that let you control, monitor or approve Claude Code, Codex, Cursor, OpenCode and other coding agents from a phone, a mobile app, the web or another device. It covers remote control apps, agent workspaces with mobile companions, phone approvals and phone terminals for agents. Coding agents on their own do not fit this list. Each entry is one line: name, what it does, and link.
+Coding agents now run for hours on your computer, but they still stop and wait for you. Remote coding agent tools put that session on your phone: start work at your desk, then steer it, answer prompts and approve commands from anywhere. This list keeps it simple: 27 tools that let you control, monitor or approve Claude Code, Codex, Cursor, OpenCode and other coding agents from a phone, a mobile app, the web or another device. It covers remote control apps, agent workspaces with mobile companions, phone approvals and phone terminals for agents. Coding agents on their own do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -55,7 +55,8 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 | [Orbtile](https://orbtile.com/) | Phone status pad that shows every agent session and lets you approve Claude Code and Codex prompts. |
 | [Codex in the ChatGPT app](https://openai.com/index/work-with-codex-from-anywhere/) | OpenAI remote control for Codex: steer threads, review output and approve commands from your phone. |
 | [JetBrains Air](https://blog.jetbrains.com/air/2026/12/air-mobile-app/) | Free iOS and Android app that remote-controls agent sessions running in JetBrains IDEs, with approvals and follow-ups from the phone. |
-| [Pippin](https://pippin.chat/) | Browser room that lets Claude Code, Codex and Cursor agents ask questions and request approvals you answer from your phone by QR code, no account or app. |
+| [Pippin](https://pippin.chat/) | Browser room that lets Claude Code, Codex and Cursor agents ask questions and request approvals you answer from your phone by QR code, no account or app.
+|[HippO](https://adhwaithas.github.io/HippO/)|self-hosted phone companion that prompts your coding agents, previews localhost, reviews diffs and approves edits from your phone.| |
 
 ## Phone Terminals for Agents
 
