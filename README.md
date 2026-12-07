@@ -56,7 +56,7 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 | [Codex in the ChatGPT app](https://openai.com/index/work-with-codex-from-anywhere/) | OpenAI remote control for Codex: steer threads, review output and approve commands from your phone. |
 | [JetBrains Air](https://blog.jetbrains.com/air/2026/12/air-mobile-app/) | Free iOS and Android app that remote-controls agent sessions running in JetBrains IDEs, with approvals and follow-ups from the phone. |
 | [Pippin](https://pippin.chat/) | Browser room that lets Claude Code, Codex and Cursor agents ask questions and request approvals you answer from your phone by QR code, no account or app.
-|[HippO](https://adhwaithas.github.io/HippO/)|self-hosted phone companion that prompts your coding agents, previews localhost, reviews diffs and approves edits from your phone.| |
+| [HippO](https://adhwaithas.github.io/HippO/) | self-hosted phone companion that prompts your coding agents, previews localhost, reviews diffs and approves edits from your phone. | |
 
 ## Phone Terminals for Agents
 
