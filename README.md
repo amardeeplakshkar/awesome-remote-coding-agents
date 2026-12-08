@@ -1,12 +1,12 @@
 # 📱 Awesome Remote Coding Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-27-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-29-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
 
 A curated list of remote coding agent tools - control Claude Code, Codex, Cursor and other AI coding agents from your phone, with mobile apps, remote control and phone approvals.
 
 ## Why This List
 
-Coding agents now run for hours on your computer, but they still stop and wait for you. Remote coding agent tools put that session on your phone: start work at your desk, then steer it, answer prompts and approve commands from anywhere. This list keeps it simple: 27 tools that let you control, monitor or approve Claude Code, Codex, Cursor, OpenCode and other coding agents from a phone, a mobile app, the web or another device. It covers remote control apps, agent workspaces with mobile companions, phone approvals and phone terminals for agents. Coding agents on their own do not fit this list. Each entry is one line: name, what it does, and link.
+Coding agents now run for hours on your computer, but they still stop and wait for you. Remote coding agent tools put that session on your phone: start work at your desk, then steer it, answer prompts and approve commands from anywhere. This list keeps it simple: 29 tools that let you control, monitor or approve Claude Code, Codex, Cursor, OpenCode and other coding agents from a phone, a mobile app, the web or another device. It covers remote control apps, agent workspaces with mobile companions, phone approvals and phone terminals for agents. Coding agents on their own do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -29,6 +29,7 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 | [Zedra](https://github.com/deltaqdev/zedra) | Remote control for AI coding agents, available on iOS and Android. |
 | [agent-remote-control](https://github.com/whzxc/agent-remote-control) | Connect ChatGPT to local coding agents including Codex, Claude, Gemini and Cursor, reachable from web, phone or desktop. |
 | [dsh-go](https://github.com/ccch1mneyyy/dsh-Go) | DeepSeek Harness in your pocket: run it on your phone or remote control your computer. |
+| [Supermux](https://apps.apple.com/us/app/supermux/id6782643917) | Free MIT remote client and self-hosted broker to run Claude Code, Codex, Cursor and OpenCode on your own computer and steer them from any device, now with agent-built applets. |
 
 ## Agent Workspaces With Mobile Companions
 
@@ -44,6 +45,7 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 | [Hub](https://usehub.dev/) | Self-hosted dispatcher that runs many Claude Code and Codex sessions and brings only the decisions to you in the browser or Telegram on your phone. |
 | [LeapMux](https://leapmux.dev/) | Pre-release workspace to run coding agents in git worktrees from desktop, browser or phone |
 | [Temmo](https://github.com/bcmyguest/temmo) | Self-hosted workspace that runs Claude Code, Codex, Cursor and OpenCode in OpenShell sandboxes, with a phone web app to steer sessions and answer their questions. |
+| [Intent](https://github.com/intent-hq/intent) | Open-source workspace where specialist agents plan in a living spec and Claude Code, Codex or Cursor build in parallel on your machines or cloud sandboxes, with phone pings. |
 
 ## Phone Approvals and First-Party Remote
 
