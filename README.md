@@ -1,6 +1,6 @@
 # 📱 Awesome Remote Coding Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-37-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-38-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
 
 A curated list of remote coding agent tools - control Claude Code, Codex, Cursor and other AI coding agents from your phone, with mobile apps, remote control and phone approvals.
 
@@ -33,6 +33,7 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 | [Supermux](https://apps.apple.com/us/app/supermux/id6782643917) | Free MIT remote client and self-hosted broker to run Claude Code, Codex, Cursor and OpenCode on your own computer and steer them from any device, now with agent-built applets. |
 | [Mimi Remote](https://github.com/gaixianggeng/mimi-remote) | Free open-source iPhone and iPad remote for Codex and Claude Code on your own Mac, Windows or Linux computer - watch progress, reply, approve actions and review diffs over LAN or Tailscale, no cloud account |
 | [PocketAgents](https://github.com/oscarka/pocketagents) | Free open-source phone remote for Claude Code, Codex, Antigravity, DeepSeek Harness and WorkBuddy, self-hosted with swipe approvals and voice input |
+| [Afar](https://github.com/nk-batman21/afar) | Free open-source Claude Code plugin that pairs a phone or browser with your computer by QR code - watch sessions, approve commands, send prompts and screenshots, with end-to-end encryption and a relay you can host yourself. |
 
 ## Agent Workspaces With Mobile Companions
 
