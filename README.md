@@ -1,12 +1,12 @@
 # 📱 Awesome Remote Coding Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-38-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-40-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
 
 A curated list of remote coding agent tools - control Claude Code, Codex, Cursor and other AI coding agents from your phone, with mobile apps, remote control and phone approvals.
 
 ## Why This List
 
-Coding agents now run for hours on your computer, but they still stop and wait for you. Remote coding agent tools put that session on your phone: start work at your desk, then steer it, answer prompts and approve commands from anywhere. This list keeps it simple: 38 tools that let you control, monitor or approve Claude Code, Codex, Cursor, OpenCode and other coding agents from a phone, a mobile app, the web or another device. It covers remote control apps, agent workspaces with mobile companions, phone approvals and phone terminals for agents. Coding agents on their own do not fit this list. Each entry is one line: name, what it does, and link.
+Coding agents now run for hours on your computer, but they still stop and wait for you. Remote coding agent tools put that session on your phone: start work at your desk, then steer it, answer prompts and approve commands from anywhere. This list keeps it simple: 40 tools that let you control, monitor or approve Claude Code, Codex, Cursor, OpenCode and other coding agents from a phone, a mobile app, the web or another device. It covers remote control apps, agent workspaces with mobile companions, phone approvals and phone terminals for agents. Coding agents on their own do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -34,6 +34,7 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 | [Mimi Remote](https://github.com/gaixianggeng/mimi-remote) | Free open-source iPhone and iPad remote for Codex and Claude Code on your own Mac, Windows or Linux computer - watch progress, reply, approve actions and review diffs over LAN or Tailscale, no cloud account |
 | [PocketAgents](https://github.com/oscarka/pocketagents) | Free open-source phone remote for Claude Code, Codex, Antigravity, DeepSeek Harness and WorkBuddy, self-hosted with swipe approvals and voice input |
 | [Afar](https://github.com/nk-batman21/afar) | Free open-source Claude Code plugin that pairs a phone or browser with your computer by QR code - watch sessions, approve commands, send prompts and screenshots, with end-to-end encryption and a relay you can host yourself. |
+| [Reemoat](https://github.com/rends-east/reemoat) | Self-hosted remote control for Claude Code, Codex, OpenCode, Kimi Code, Grok Build and Cursor on your own machines, supervised from laptop or phone with end-to-end encryption. |
 
 ## Agent Workspaces With Mobile Companions
 
@@ -53,6 +54,7 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 | [Ringleader](https://ringleader.dev/) | Free Mac and Windows app that runs Claude Code, Codex and other agents in isolated VM workstations, with a phone browser view to answer questions and approve next steps |
 | [Chord](https://chord.yez.llc) | Native Mac workspace for Codex, Claude Code and Antigravity with an iPhone remote to send tasks and approve actions - free on home Wi-Fi or Tailscale with one agent. |
 | [Mcode](https://github.com/huangbh2020/mcode) | Free MIT desktop command center for Claude Code, Codex, Antigravity, Pi and OpenCode, with phone remote control by LAN QR code or SSH tunnel to monitor, approve and review diffs. |
+| [TaroBird](https://github.com/cloveric/tarobird) | Free open-source self-hosted workspace that runs Claude Code, Codex and other terminal agents as chat Bots you steer from desktop or phone. |
 
 ## Phone Approvals and First-Party Remote
 
