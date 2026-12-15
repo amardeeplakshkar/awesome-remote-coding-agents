@@ -1,8 +1,8 @@
-# 📱 Awesome Remote Coding Agents
+# 📱 Awesome Remote Coding Agents - Control Claude Code, Codex and Cursor From Your Phone
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-40-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
 
-A curated list of remote coding agent tools - control Claude Code, Codex, Cursor and other AI coding agents from your phone, with mobile apps, remote control and phone approvals.
+Remote coding agents: a curated list of 40 tools to control Claude Code, Codex, Cursor and other AI coding agents from your phone - mobile apps, remote control, phone approvals and SSH terminals. Entries are verified before listing, one clean line each.
 
 ## Why This List
 
@@ -14,6 +14,7 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 - Agent Workspaces With Mobile Companions
 - Phone Approvals and First-Party Remote
 - Phone Terminals for Agents
+- Related Lists
 - Contributing
 - License
 
@@ -80,6 +81,19 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 | [Agito](https://apps.apple.com/us/app/agito-ai-agent-ssh-terminal/id6811005253) | iPhone SSH terminal that puts the AI coding agents on your own machines in your pocket. |
 | [Remote Terminal](https://apps.apple.com/sl/app/remote-terminal-ssh-tmux/id6808476836) | iPhone SSH and tmux app that shows every AI coding agent and flags the one waiting for approval. |
 | [CodeAgents Mobile](https://github.com/eugenepyvovarov/codeagentsmobile) | Native iOS app to control remote OpenCode instances, create sessions and send prompts. |
+
+## Related Lists
+
+- [awesome-ai-agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents that plan, build and ship code
+- [awesome-claude-code-agent-skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - Agent skills for Claude Code, Codex and Cursor
+- [awesome-cursor-coding-plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - Cursor plugins for AI coding agents
+- [awesome-agent-browser-tools](https://github.com/amardeeplakshkar/awesome-agent-browser-tools) - Browser tools and MCP servers for AI agents
+- [awesome-long-running-ai-agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - Persistent agents that keep working for hours or days
+- [awesome-local-ai-coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - Desktop AI coworkers that run on your own machine
+- [awesome-coding-agent-video-tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - Tools that let coding agents make and edit videos
+- [awesome-ai-agent-chatbots](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots) - AI agents inside Discord, Telegram and Slack
+- [awesome-agent-secrets-management](https://github.com/amardeeplakshkar/awesome-agent-secrets-management) - Keep API keys out of AI agents
+- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - Permanently free LLM APIs, no credit card required
 
 ## Contributing
 
