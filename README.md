@@ -1,8 +1,8 @@
 # 📱 Awesome Remote Coding Agents - Control Claude Code, Codex and Cursor From Your Phone
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-46-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-47-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
 
-Remote coding agents: a curated list of 46 tools to control Claude Code, Codex, Cursor and other AI coding agents from your phone - mobile apps, remote control, phone approvals and SSH terminals. Entries are verified before listing, one clean line each.
+Remote coding agents: a curated list of 47 tools to control Claude Code, Codex, Cursor and other AI coding agents from your phone - mobile apps, remote control, phone approvals and SSH terminals. Entries are verified before listing, one clean line each.
 
 ## Why This List
 
@@ -76,8 +76,10 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 | [HippO](https://adhwaithas.github.io/HippO/) | self-hosted phone companion that prompts your coding agents, previews localhost, reviews diffs and approves edits from your phone. | |
 | [Claude Code Remote Control](https://code.claude.com/docs/en/remote-control) | Anthropic first-party remote - steer a Claude Code session on your computer from the Claude app or browser, answer prompts and get push notifications. |
 | [OpenCode Mobile](https://opencode.ai/mobile) | Official iPhone and Android remote for OpenCode on your computer - pair by QR code to start, steer and approve sessions from your phone. |
-| [Monish](https://monish.cc/guides/approve-claude-code-permissions-from-iphone) | Free iPhone app with no account that sends Claude Code permission requests, questions and finished turns to your lock screen so you can allow, deny or reply from your phone. | |
+| [Monish](https://monish.cc/guides/approve-claude-code-permissions-from-iphone) | Free iPhone app with no account that sends Claude Code permission requests, questions and finished turns to your lock screen so you can 
+allow, deny or reply from your phone. | |
 
+| [Claude Code Channels](https://code.claude.com/docs/en/channels) | Anthropic research preview plugins that let you chat with a Claude Code session from Telegram, Discord or iMessage and approve tool use from your phone. |
 ## Phone Terminals for Agents
 
 
