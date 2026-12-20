@@ -1,8 +1,8 @@
 # 📱 Awesome Remote Coding Agents - Control Claude Code, Codex and Cursor From Your Phone
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-49-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-50-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
 
-Remote coding agents: a curated list of 49 tools to control Claude Code, Codex, Cursor and other AI coding agents from your phone - mobile apps, remote control, phone approvals and SSH terminals. Entries are verified before listing, one clean line each.
+Remote coding agents: a curated list of 50 tools to control Claude Code, Codex, Cursor and other AI coding agents from your phone - mobile apps, remote control, phone approvals and SSH terminals. Entries are verified before listing, one clean line each.
 
 ## Why This List
 
@@ -41,6 +41,7 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 | [Cosyra](https://cosyra.com) | iPhone and Android app to run Claude Code, Codex and OpenCode in a persistent cloud VM or on your own computer - free remote control of your own machine, with file browsing, diff review and 
 | [Enjoy](https://enjoy.dev) | Phone remote and desktop app that runs Claude Code, Codex, Grok Build, Antigravity, Muse Code and OpenCode on your own computers, with a monthly subscription and a 7-day free trial |
 | [Nuclr Commander](https://www.nuclr.dev/) | Free desktop app for Windows, macOS and Linux that runs Claude Code, Codex, Pi, OpenCode, Grok Build and Antigravity side by side, with phone prompts and approvals through Nuclr Remote over an end-to-end encrypted relay, no account or card |screenshot attachments. |
+| [Vesper](https://macremote.io) | Remote desktop app for Apple silicon Macs that puts the whole Mac screen and Claude Code and Codex sessions on your iPhone or iPad, with one tap to answer a waiting agent. |
 
 ## Agent Workspaces With Mobile Companions
 
