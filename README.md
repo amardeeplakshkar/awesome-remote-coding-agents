@@ -10,13 +10,13 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 
 ## Contents
 
-- Remote Control Apps
-- Agent Workspaces With Mobile Companions
-- Phone Approvals and First-Party Remote
-- Phone Terminals for Agents
-- Related Lists
-- Contributing
-- License
+- [Remote Control Apps](#remote-control-apps) (20)
+- [Agent Workspaces With Mobile Companions](#agent-workspaces-with-mobile-companions) (16)
+- [Phone Approvals and First-Party Remote](#phone-approvals-and-first-party-remote) (10)
+- [Phone Terminals for Agents](#phone-terminals-for-agents) (4)
+- [Related Lists](#related-lists)
+- [Contributing](#contributing)
+- [License](#license)
 
 ## Remote Control Apps
 
@@ -37,10 +37,10 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 | [Afar](https://github.com/nk-batman21/afar) | Free open-source Claude Code plugin that pairs a phone or browser with your computer by QR code - watch sessions, approve commands, send prompts and screenshots, with end-to-end encryption and a relay you can host yourself. |
 | [Reemoat](https://github.com/rends-east/reemoat) | Self-hosted remote control for Claude Code, Codex, OpenCode, Kimi Code, Grok Build and Cursor on your own machines, supervised from laptop or phone with end-to-end encryption. |
 | [Deskless](https://deskless.app/) | iPhone, iPad and Android app to steer Claude Code, Codex and other agents on paired Mac, Windows and Linux computers, with phone approvals and a free host app - mobile remote control needs Pro. |
-| [Grass](https://codeongrass.com) | iPhone app that dispatches Claude Code and OpenCode tasks to a persistent hosted VM or your own Mac or server, with phone approvals, diff review and 10 free hours with no card. | |
-| [Cosyra](https://cosyra.com) | iPhone and Android app to run Claude Code, Codex and OpenCode in a persistent cloud VM or on your own computer - free remote control of your own machine, with file browsing, diff review and 
+| [Grass](https://codeongrass.com) | iPhone app that dispatches Claude Code and OpenCode tasks to a persistent hosted VM or your own Mac or server, with phone approvals, diff review and 10 free hours with no card. |
+| [Cosyra](https://cosyra.com) | iPhone and Android app to run Claude Code, Codex and OpenCode in a persistent cloud VM or on your own computer - free remote control of your own machine, with file browsing, diff review and |
 | [Enjoy](https://enjoy.dev) | Phone remote and desktop app that runs Claude Code, Codex, Grok Build, Antigravity, Muse Code and OpenCode on your own computers, with a monthly subscription and a 7-day free trial |
-| [Nuclr Commander](https://www.nuclr.dev/) | Free desktop app for Windows, macOS and Linux that runs Claude Code, Codex, Pi, OpenCode, Grok Build and Antigravity side by side, with phone prompts and approvals through Nuclr Remote over an end-to-end encrypted relay, no account or card |screenshot attachments. |
+| [Nuclr Commander](https://www.nuclr.dev/) | Free desktop app for Windows, macOS and Linux that runs Claude Code, Codex, Pi, OpenCode, Grok Build and Antigravity side by side, with phone prompts and approvals through Nuclr Remote over an end-to-end encrypted relay, no account or card, screenshot attachments. |
 | [Vesper](https://macremote.io) | Remote desktop app for Apple silicon Macs that puts the whole Mac screen and Claude Code and Codex sessions on your iPhone or iPad, with one tap to answer a waiting agent. |
 
 ## Agent Workspaces With Mobile Companions
@@ -74,13 +74,11 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 | [Orbtile](https://orbtile.com/) | Phone status pad that shows every agent session and lets you approve Claude Code and Codex prompts. |
 | [Codex in the ChatGPT app](https://openai.com/index/work-with-codex-from-anywhere/) | OpenAI remote control for Codex: steer threads, review output and approve commands from your phone. |
 | [JetBrains Air](https://blog.jetbrains.com/air/2026/12/air-mobile-app/) | Free iOS and Android app that remote-controls agent sessions running in JetBrains IDEs, with approvals and follow-ups from the phone. |
-| [Pippin](https://pippin.chat/) | Browser room that lets Claude Code, Codex and Cursor agents ask questions and request approvals you answer from your phone by QR code, no account or app.
-| [HippO](https://adhwaithas.github.io/HippO/) | self-hosted phone companion that prompts your coding agents, previews localhost, reviews diffs and approves edits from your phone. | |
+| [Pippin](https://pippin.chat/) | Browser room that lets Claude Code, Codex and Cursor agents ask questions and request approvals you answer from your phone by QR code, no account or app. |
+| [HippO](https://adhwaithas.github.io/HippO/) | self-hosted phone companion that prompts your coding agents, previews localhost, reviews diffs and approves edits from your phone. |
 | [Claude Code Remote Control](https://code.claude.com/docs/en/remote-control) | Anthropic first-party remote - steer a Claude Code session on your computer from the Claude app or browser, answer prompts and get push notifications. |
 | [OpenCode Mobile](https://opencode.ai/mobile) | Official iPhone and Android remote for OpenCode on your computer - pair by QR code to start, steer and approve sessions from your phone. |
-| [Monish](https://monish.cc/guides/approve-claude-code-permissions-from-iphone) | Free iPhone app with no account that sends Claude Code permission requests, questions and finished turns to your lock screen so you can 
-allow, deny or reply from your phone. | |
-
+| [Monish](https://monish.cc/guides/approve-claude-code-permissions-from-iphone) | Free iPhone app with no account that sends Claude Code permission requests, questions and finished turns to your lock screen so you can allow, deny or reply from your phone. |
 | [Claude Code Channels](https://code.claude.com/docs/en/channels) | Anthropic research preview plugins that let you chat with a Claude Code session from Telegram, Discord or iMessage and approve tool use from your phone. |
 ## Phone Terminals for Agents
 
