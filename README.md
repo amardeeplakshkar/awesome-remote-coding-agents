@@ -42,7 +42,7 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 | [Enjoy](https://enjoy.dev) | Phone remote and desktop app that runs Claude Code, Codex, Grok Build, Antigravity, Muse Code and OpenCode on your own computers, with a monthly subscription and a 7-day free trial |
 | [Nuclr Commander](https://www.nuclr.dev/) | Free desktop app for Windows, macOS and Linux that runs Claude Code, Codex, Pi, OpenCode, Grok Build and Antigravity side by side, with phone prompts and approvals through Nuclr Remote over an end-to-end encrypted relay, no account or card, screenshot attachments. |
 | [Vesper](https://macremote.io) | Remote desktop app for Apple silicon Macs that puts the whole Mac screen and Claude Code and Codex sessions on your iPhone or iPad, with one tap to answer a waiting agent. |
-| [Pairfob](https://github.com/arronKler/pairfob) | Free open-source Apache-2.0 phone remote for Claude Code, Codex and Grok on your own computer, paired by one QR scan with end-to-end encrypted WebRTC and no account | |
+| [Pairfob](https://github.com/arronKler/pairfob) | Free open-source Apache-2.0 phone remote for Claude Code, Codex and Grok on your own computer, paired by one QR scan with end-to-end encrypted WebRTC and no account |
 | [Hotline](https://github.com/1broseidon/hotline) | Free open-source self-hosted room for AI agent teams that lets you text or call local Claude Code and Codex from your phone, no account | 
 | [Fardesk](https://github.com/franzenzenhofer/fardesk-open-source) | Free open-source Apache-2.0 iPhone and Mac app that lists every Claude Code session on your computers and lets you reply from your phone over Tailscale, no account |
 | [CCGram](https://github.com/alexei-led/ccgram) | Free open-source Telegram bridge that lets you monitor and steer Claude Code, Codex and other terminal agents from your phone, one topic per session |
@@ -106,16 +106,16 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 
 ## Related Lists
 
-- [awesome-ai-agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents that plan, build and ship code
-- [awesome-claude-code-agent-skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - Agent skills for Claude Code, Codex and Cursor
-- [awesome-cursor-coding-plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - Cursor plugins for AI coding agents
-- [awesome-agent-browser-tools](https://github.com/amardeeplakshkar/awesome-agent-browser-tools) - Browser tools and MCP servers for AI agents
-- [awesome-long-running-ai-agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - Persistent agents that keep working for hours or days
-- [awesome-local-ai-coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - Desktop AI coworkers that run on your own machine
-- [awesome-coding-agent-video-tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - Tools that let coding agents make and edit videos
-- [awesome-ai-agent-chatbots](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots) - AI agents inside Discord, Telegram and Slack
-- [awesome-agent-secrets-management](https://github.com/amardeeplakshkar/awesome-agent-secrets-management) - Keep API keys out of AI agents
-- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - Permanently free LLM APIs, no credit card required
+- [awesome-ai-agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - 52 AI coding agents that plan, build and ship code
+- [awesome-claude-code-agent-skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - 79 agent skills for Claude Code, Codex and Cursor
+- [awesome-cursor-coding-plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - 39 Cursor plugins for AI coding agents
+- [awesome-agent-browser-tools](https://github.com/amardeeplakshkar/awesome-agent-browser-tools) - 50 browser tools and MCP servers for AI agents
+- [awesome-long-running-ai-agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - 37 persistent agents that keep working for hours or days
+- [awesome-local-ai-coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - 47 desktop AI coworkers that run on your own machine
+- [awesome-coding-agent-video-tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - 67 tools that let coding agents make and edit videos
+- [awesome-ai-agent-chatbots](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots) - 36 AI agents inside Discord, Telegram and Slack
+- [awesome-agent-secrets-management](https://github.com/amardeeplakshkar/awesome-agent-secrets-management) - 39 tools that keep API keys out of AI agents
+- [awesome-free-llm-apis](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - 61 permanently free LLM APIs, no credit card required
 
 ## Contributing
 
