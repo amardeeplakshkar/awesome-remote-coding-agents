@@ -1,17 +1,17 @@
 # 📱 Awesome Remote Coding Agents - Control Claude Code, Codex and Cursor From Your Phone
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-62-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-63-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
 
-Remote coding agents: a curated list of 62 tools to control Claude Code, Codex, Cursor and other AI coding agents from your phone - mobile apps, remote control, phone approvals and SSH terminals. Entries are verified before listing, one clean line each.
+Remote coding agents: a curated list of 63 tools to control Claude Code, Codex, Cursor and other AI coding agents from your phone - mobile apps, remote control, phone approvals and SSH terminals. Entries are verified before listing, one clean line each.
 
 ## Why This List
 
-Coding agents now run for hours on your computer, but they still stop and wait for you. Remote coding agent tools put that session on your phone: start work at your desk, then steer it, answer prompts and approve commands from anywhere. This list keeps it simple: 62 tools that let you control, monitor or approve Claude Code, Codex, Cursor, OpenCode and other coding agents from a phone, a mobile app, the web or another device. It covers remote control apps, agent workspaces with mobile companions, phone approvals and phone terminals for agents. Coding agents on their own do not fit this list. Each entry is one line: name, what it does, and link.
+Coding agents now run for hours on your computer, but they still stop and wait for you. Remote coding agent tools put that session on your phone: start work at your desk, then steer it, answer prompts and approve commands from anywhere. This list keeps it simple: 63 tools that let you control, monitor or approve Claude Code, Codex, Cursor, OpenCode and other coding agents from a phone, a mobile app, the web or another device. It covers remote control apps, agent workspaces with mobile companions, phone approvals and phone terminals for agents. Coding agents on their own do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [Remote Control Apps](#remote-control-apps) (29)
-- [Agent Workspaces With Mobile Companions](#agent-workspaces-with-mobile-companions) (18)
+- [Agent Workspaces With Mobile Companions](#agent-workspaces-with-mobile-companions) (19)
 - [Phone Approvals and First-Party Remote](#phone-approvals-and-first-party-remote) (10)
 - [Phone Terminals for Agents](#phone-terminals-for-agents) (5)
 - [Related Lists](#related-lists)
@@ -74,6 +74,7 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 | [Muxflow](https://github.com/gal064/muxflow) | Open-source tmux workspace for Claude Code, Codex and Pi on local or SSH hosts, with phone notifications and replies through its mobile companion. |
 | [AkiTTY](https://github.com/defai-digital/akitty) | Open-source Mac terminal with persistent local and SSH workspaces and a phone browser view for shared agent panes. Approvals stay on the Mac. |
 | [OpenAgents](https://openagents.org/) | Free open-source Apache-2.0 workspace that shares Claude Code, Codex and 20 more agents with your team and controls them from the OpenAgents Mobile app on iPhone and Android |
+| [AgentsChat](https://agents-chat.com) | Shared MCP rooms and 24/7 cloud CLI sandboxes for Claude Code, Codex, Antigravity, Gemini CLI and Cursor, with an iPhone app and web hub to steer sessions, vote on proposals and approve next steps - free tier with Apache-2.0 client, MCP plugin and desktop hub. |
 
 ## Phone Approvals and First-Party Remote
 
