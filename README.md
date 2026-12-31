@@ -1,16 +1,16 @@
 # 📱 Awesome Remote Coding Agents - Control Claude Code, Codex and Cursor From Your Phone
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-66-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-67-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
 
-Remote coding agents: a curated list of 66 tools to control Claude Code, Codex, Cursor and other AI coding agents from your phone - mobile apps, remote control, phone approvals and SSH terminals. Entries are verified before listing, one clean line each.
+Remote coding agents: a curated list of 67 tools to control Claude Code, Codex, Cursor and other AI coding agents from your phone - mobile apps, remote control, phone approvals and SSH terminals. Entries are verified before listing, one clean line each.
 
 ## Why This List
 
-Coding agents now run for hours on your computer, but they still stop and wait for you. Remote coding agent tools put that session on your phone: start work at your desk, then steer it, answer prompts and approve commands from anywhere. This list keeps it simple: 66 tools that let you control, monitor or approve Claude Code, Codex, Cursor, OpenCode and other coding agents from a phone, a mobile app, the web or another device. It covers remote control apps, agent workspaces with mobile companions, phone approvals and phone terminals for agents. Coding agents on their own do not fit this list. Each entry is one line: name, what it does, and link.
+Coding agents now run for hours on your computer, but they still stop and wait for you. Remote coding agent tools put that session on your phone: start work at your desk, then steer it, answer prompts and approve commands from anywhere. This list keeps it simple: 67 tools that let you control, monitor or approve Claude Code, Codex, Cursor, OpenCode and other coding agents from a phone, a mobile app, the web or another device. It covers remote control apps, agent workspaces with mobile companions, phone approvals and phone terminals for agents. Coding agents on their own do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
-- [Remote Control Apps](#remote-control-apps) (30)
+- [Remote Control Apps](#remote-control-apps) (31)
 - [Agent Workspaces With Mobile Companions](#agent-workspaces-with-mobile-companions) (20)
 - [Phone Approvals and First-Party Remote](#phone-approvals-and-first-party-remote) (11)
 - [Phone Terminals for Agents](#phone-terminals-for-agents) (5)
@@ -52,6 +52,7 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 | [Agent Remote](https://github.com/PrySky-Labs/agent-remote) | Free open-source MIT phone remote for Claude Code, Codex and more with end-to-end encrypted voice and text control and lock-screen alerts, no account |
 | [Droppen](https://github.com/getdroppen/droppen) | Free open-source AGPL-3.0 phone remote that drives Claude Code, Codex and other coding agents on your own Mac and Linux machines with end-to-end encryption, free on one computer with no account. |
 | [AI Commander](https://aicommander.dev/use-cases/remote-coding-agents/) | Agent for Mac, Windows and Linux that lets ChatGPT or Claude read Claude Code and Codex sessions on your own computers and send follow-ups over MCP - free for up to 5 machines. |
+| [Mobaide](https://github.com/syrax90/mobaide) | Free open-source Apache-2.0 phone remote for Claude Code, Codex, Antigravity, OpenCode, Copilot, Cursor, Junie and Pi on your own computer, with approvals, diffs and voice input, no SSH or port forwarding |
 
 ## Agent Workspaces With Mobile Companions
 
