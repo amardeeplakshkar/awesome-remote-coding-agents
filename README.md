@@ -1,17 +1,17 @@
 # 📱 Awesome Remote Coding Agents - Control Claude Code, Codex and Cursor From Your Phone
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-67-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-68-blue.svg)](https://github.com/amardeeplakshkar/awesome-remote-coding-agents)
 
-Remote coding agents: a curated list of 67 tools to control Claude Code, Codex, Cursor and other AI coding agents from your phone - mobile apps, remote control, phone approvals and SSH terminals. Entries are verified before listing, one clean line each.
+Remote coding agents: a curated list of 68 tools to control Claude Code, Codex, Cursor and other AI coding agents from your phone - mobile apps, remote control, phone approvals and SSH terminals. Entries are verified before listing, one clean line each.
 
 ## Why This List
 
-Coding agents now run for hours on your computer, but they still stop and wait for you. Remote coding agent tools put that session on your phone: start work at your desk, then steer it, answer prompts and approve commands from anywhere. This list keeps it simple: 67 tools that let you control, monitor or approve Claude Code, Codex, Cursor, OpenCode and other coding agents from a phone, a mobile app, the web or another device. It covers remote control apps, agent workspaces with mobile companions, phone approvals and phone terminals for agents. Coding agents on their own do not fit this list. Each entry is one line: name, what it does, and link.
+Coding agents now run for hours on your computer, but they still stop and wait for you. Remote coding agent tools put that session on your phone: start work at your desk, then steer it, answer prompts and approve commands from anywhere. This list keeps it simple: 68 tools that let you control, monitor or approve Claude Code, Codex, Cursor, OpenCode and other coding agents from a phone, a mobile app, the web or another device. It covers remote control apps, agent workspaces with mobile companions, phone approvals and phone terminals for agents. Coding agents on their own do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [Remote Control Apps](#remote-control-apps) (31)
-- [Agent Workspaces With Mobile Companions](#agent-workspaces-with-mobile-companions) (20)
+- [Agent Workspaces With Mobile Companions](#agent-workspaces-with-mobile-companions) (21)
 - [Phone Approvals and First-Party Remote](#phone-approvals-and-first-party-remote) (11)
 - [Phone Terminals for Agents](#phone-terminals-for-agents) (5)
 - [Related Lists](#related-lists)
@@ -78,6 +78,7 @@ Coding agents now run for hours on your computer, but they still stop and wait f
 | [OpenAgents](https://openagents.org/) | Free open-source Apache-2.0 workspace that shares Claude Code, Codex and 20 more agents with your team and controls them from the OpenAgents Mobile app on iPhone and Android |
 | [AgentsChat](https://agents-chat.com) | Shared MCP rooms and 24/7 cloud CLI sandboxes for Claude Code, Codex, Antigravity, Gemini CLI and Cursor, with an iPhone app and web hub to steer sessions, vote on proposals and approve next steps - free tier with Apache-2.0 client, MCP plugin and desktop hub. |
 | [Laze](https://laze.so/) | Hosted team chat for Claude Code and Codex agents, on your own machine or in the cloud, with an iPhone app and web access to send them tasks and read their answers - free for up to 2 people. |
+| [Selan Reactor](https://selan.ai/docs/phone-app) | Hosted coding agents that run on a schedule or on GitHub and GitLab events and open merge requests, with an iPhone and Android app to read runs, stop them and answer the agents' questions - early access, needs a Selan account. |
 
 ## Phone Approvals and First-Party Remote
 
